@@ -345,7 +345,8 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 For a detailed technical overview of the datasets, descriptive statistics, analytical methodology, and reproducibility, see the supplementary documentation:
 
-📄 **[Placebo Effect — Metrics & Results (Technical Supplement)](TECHNICAL_RESULTS.md)**
+📄 **[Placebo Effect — Metrics & Results (TECHNICAL RESULTS)](TECHNICAL-RESULTS.md)**
+
 
 The technical supplement includes:
 
