@@ -345,7 +345,7 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 For a detailed technical overview of the datasets, descriptive statistics, analytical methodology, and reproducibility, see the supplementary documentation:
 
-📄 **[Placebo Effect — Metrics & Results (TECHNICAL RESULTS)](TECHNICAL-RESULTS.md)**
+📄 **[Placebo Effect — Metrics & Results (TECHNICAL RESULTS)](https://github.com/Dreamerol/PLACEBO-EFFECT-ML/blob/main/TECHNICAL-RESULTS.md)**
 
 
 The technical supplement includes:
