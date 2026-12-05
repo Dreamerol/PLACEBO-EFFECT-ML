@@ -1,7 +1,10 @@
 # Placebo Effect — Metrics & Results (Technical Supplement)
 
+<br>
 
 ## Datasets
+
+<br>
 
 ### 1) `bladder1.csv` — bladder tumor recurrence trial
 
@@ -18,6 +21,8 @@
 - Recurrence events (`status = 1` rows): 189
 - Death events (`status = 2` rows): 2
 - Max follow-up (`stop`): 64 (months)
+
+  <br>
 
 ### 2) `asthma-prevention-trial.txt` — recurrent-event / survival data
 
