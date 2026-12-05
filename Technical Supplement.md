@@ -1,10 +1,10 @@
 # Placebo Effect — Metrics & Results (Technical Supplement)
 
-<br>
+
 
 ## Datasets
 
-<br>
+
 
 ### 1) `bladder1.csv` — bladder tumor recurrence trial
 
@@ -22,7 +22,7 @@
 - Death events (`status = 2` rows): 2
 - Max follow-up (`stop`): 64 (months)
 
-  <br>
+
 
 ### 2) `asthma-prevention-trial.txt` — recurrent-event / survival data
 
@@ -42,6 +42,18 @@
 - **Modeling** — Random Forest, Logistic Regression, and Neural Network classifiers.
 - **Validation** — cross-validation with accuracy, precision, recall, and AUC.
 - **Reporting** — visualizations with Matplotlib, Seaborn, and Plotly.
+
+---
+
+
+## Interpretation & Limitations
+
+- Recurrence rates represent descriptive comparisons between treatment groups.
+- Recurrent events may include multiple events from the same patient.
+- Predictive model performance does not establish causal treatment effects.
+- The observed treatment-group differences should not independently be interpreted as evidence of a placebo effect.
+- Results should be interpreted in the context of the original clinical trial designs and dataset limitations.
+
 
 ---
 
