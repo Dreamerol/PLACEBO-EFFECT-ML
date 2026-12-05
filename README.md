@@ -267,6 +267,7 @@ By blending **psychology, physiology, and data science**, we aim to provide rese
 ---
 
 
+
 ### 🏛️ Project Background / История на изследването
 
 The journey began with a simple but powerful question:  
@@ -335,6 +336,38 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 
 ---
+
+
+
+---
+
+### 📑 Technical Supplement — Metrics & Results
+
+For a detailed technical overview of the datasets, descriptive statistics, analytical methodology, and reproducibility, see the supplementary documentation:
+
+📄 **[Placebo Effect — Metrics & Results (Technical Supplement)](TECHNICAL_RESULTS.md)**
+
+The technical supplement includes:
+
+- **Datasets:** Dataset characteristics, sample sizes, person-period records, and treatment groups.
+- **Descriptive Statistics:** Recurrence rates, event counts, and follow-up information.
+- **Data Preprocessing:** Missing-value handling, categorical encoding, and start/stop interval processing.
+- **Exploratory Data Analysis:** Distributions, trends, and correlations.
+- **Machine Learning:** Random Forest, Logistic Regression, and Neural Network approaches.
+- **Model Validation:** Cross-validation, accuracy, precision, recall, and AUC.
+- **Reproducibility:** Data sources, notebook references, and instructions for recomputing results.
+
+**Implementation:** Data loading, preprocessing, EDA, and modeling are documented in `placebo_effect.ipynb`.
+
+**Scientific Note:** Descriptive treatment-group differences and predictive model performance do not independently establish a causal placebo effect.
+
+
+
+
+---
+
+
+
 
 ### 🧰 **Skills / Използвани умения**
 - Python, Pandas, NumPy  
