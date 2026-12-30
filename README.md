@@ -6,8 +6,8 @@
 
 <h1 align="center">
   <a href="https://github.com/Dreamerol/PORTFOLIO"
-     title="Applied Machine Learning & Data Analysis project — exploring the Placebo Effect through data, statistical analysis, and ML models. Placebo Effect — Applied ML & Data Analysis, Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Backend • Data Systems & APIs • Applied Machine Learning">
-    𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗟 & 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦
+     title="Data Analysis project — exploring the Placebo Effect through clinical trial data and statistical analysis. Placebo Effect — Data Analysis, Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Backend • Data Systems & APIs • Applied Machine Learning">
+    𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗖𝗟𝗜𝗡𝗜𝗖𝗔𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦
   </a>
 </h1>
 
@@ -33,7 +33,7 @@
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA-KOSEVA-PLACEBO.jpg"
     width="100%"
-    alt="Placebo Effect — Applied ML & Data Analysis • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Backend • Data Systems & APIs • Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia"
+    alt="Placebo Effect — Data Analysis • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Backend • Data Systems & APIs • Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia"
   />
 </a>
 
@@ -200,7 +200,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 ✨ **Imagine walking into a clinic, receiving a treatment, and feeling better—not because of the medicine itself, but because you believe it will work.**  
 
-This is the fascinating world of the **Placebo Effect**. Our project dives deep into this phenomenon, analyzing real clinical trial data to uncover **how beliefs and expectations shape patient outcomes**.  
+This is the fascinating world of the **Placebo Effect**. Our project dives deep into this phenomenon, analyzing real clinical trial data to see **how patients on placebo do compared with patients on a real treatment**.  
 
 By blending **psychology, physiology, and data science**, we aim to provide researchers with actionable insights that can improve trial designs and, ultimately, patient care.  
 
@@ -243,10 +243,10 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 
 ### 🎯 **Objectives / Поставени цели**
-1. Analyze historical clinical trial data to identify **patterns in placebo responses**.  
-2. Investigate **factors influencing placebo effectiveness**, such as age, gender, type of illness, and trial design.  
-3. Develop **predictive models** that can estimate the likelihood of a placebo response based on patient and treatment features.  
-4. Provide **insights for researchers and clinicians** to improve trial design and patient care.
+1. Analyze historical clinical trial data to compare **placebo with real treatments**.  
+2. Count **recurrences and attacks per patient**, not only per row of the table.  
+3. Check whether the differences could be **due to chance**.  
+4. Explain the results in **plain language**, together with their limits.
 
 ---
 
@@ -255,12 +255,12 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 
 ### 🛠️ **Methodology / Процес**
-- **Data Collection:** Aggregated anonymized clinical trial datasets from public repositories and scientific publications.  
-- **Data Cleaning & Preprocessing:** Handled missing values, normalized scales, and encoded categorical variables.  
-- **Exploratory Data Analysis (EDA):** Visualized trends, distributions, and correlations to detect significant patterns in placebo responses.  
-- **Modeling:** Built and compared multiple machine learning models (e.g., Random Forest, Logistic Regression, Neural Networks) to predict placebo effectiveness.  
-- **Validation:** Applied cross-validation and performance metrics (accuracy, precision, recall, AUC) to ensure robust results.  
-- **Visualization & Reporting:** Created interactive charts and dashboards to communicate findings clearly.
+- **Data Collection:** Two public, anonymized clinical trial datasets: bladder cancer (118 patients) and childhood asthma (232 children).  
+- **Data Cleaning & Preprocessing:** Removed the columns that are not needed, labelled the treatments, and calculated the time intervals.  
+- **Exploratory Data Analysis (EDA):** Visualized trends, distributions, and correlations in the two datasets.  
+- **Patient-Level Comparison:** Counted recurrences and attacks for each patient in every treatment group.  
+- **Statistical Tests:** Fisher's exact test for the bladder cancer trial and a permutation test for the asthma trial.  
+- **Visualization & Reporting:** Bar charts, pie charts, histograms and heatmaps in the notebook.
 
 ---
 
@@ -269,10 +269,10 @@ The **Placebo Effect** project explores exactly that—how patients respond when
 
 
 ### 📊 **Results / Постигнати резултати**
-- Identified **key factors** influencing placebo response, including patient age, trial duration, and treatment presentation.  
-- Developed a **predictive model** achieving high accuracy in classifying likely responders to placebo treatments.  
-- Generated **visual reports** demonstrating patterns and trends that can assist future clinical research.  
-- Contributed to a better understanding of the **psychological and statistical dimensions** of placebo effects in medicine.
+- **Bladder cancer:** the tumor came back in **60%** of the patients on placebo and in **47%** of the patients on each real treatment. The groups are small and the difference may be due to chance (p = 0.26 and 0.28).  
+- **Asthma:** the children on placebo had **4.1** attacks each and the children on medication **3.0** (p = 0.04).  
+- The hypothesis that placebo is the best treatment was **not confirmed**: the tumor came back in fewer of the patients on a real treatment, and the children on medication had fewer attacks.  
+- The placebo effect itself **cannot be measured** with these data, because there is no group without any treatment.
 
 
 
@@ -290,15 +290,14 @@ The technical supplement includes:
 
 - **Datasets:** Dataset characteristics, sample sizes, person-period records, and treatment groups.
 - **Descriptive Statistics:** Recurrence rates, event counts, and follow-up information.
-- **Data Preprocessing:** Missing-value handling, categorical encoding, and start/stop interval processing.
+- **Data Preprocessing:** Column selection, treatment labels, and start/stop interval processing.
 - **Exploratory Data Analysis:** Distributions, trends, and correlations.
-- **Machine Learning:** Random Forest, Logistic Regression, and Neural Network approaches.
-- **Model Validation:** Cross-validation, accuracy, precision, recall, and AUC.
+- **Statistical Tests:** Fisher's exact test and permutation test.
 - **Reproducibility:** Data sources, notebook references, and instructions for recomputing results.
 
-**Implementation:** Data loading, preprocessing, EDA, and modeling are documented in `placebo_effect.ipynb`.
+**Implementation:** Data loading, preprocessing, EDA, and statistical tests are documented in `placebo_effect.ipynb`.
 
-**Scientific Note:** Descriptive treatment-group differences and predictive model performance do not independently establish a causal placebo effect.
+**Scientific Note:** This is a data analysis exercise, not medical advice. The differences between the treatment groups do not measure the placebo effect itself.
 
 
 
@@ -310,9 +309,8 @@ The technical supplement includes:
 
 ### 🧰 **Skills / Използвани умения**
 - Python, Pandas, NumPy  
-- Scikit-learn, TensorFlow / Keras  
-- Data Visualization (Matplotlib, Seaborn, Plotly)  
-- Statistical Analysis & Machine Learning  
+- Data Visualization (Matplotlib, Seaborn)  
+- Statistical Analysis  
 - Clinical Data Interpretation
 
 ---
@@ -321,7 +319,7 @@ The technical supplement includes:
 
 ### 🚀 Key Features & Workflow
 - 📊 **Exploratory Data Analysis (EDA):** Identify patterns in clinical trial datasets  
-- 🤖 **Machine Learning:** Predict placebo responses  
+- 🧮 **Statistical Tests:** Check whether a difference may be due to chance  
 - 💡 **Insights & Patterns:** Key findings affecting outcomes and decision making  
 - 🧪 **Scientific Method:** Hypothesis testing and validation
 
@@ -331,8 +329,7 @@ The technical supplement includes:
 ### 🖥️ Tech Stack
 - 🐍 Python  
 - 📊 Pandas, NumPy  
-- 📈 Matplotlib, Seaborn, Plotly  
-- 🤖 Scikit-learn, TensorFlow / Keras  
+- 📈 Matplotlib, Seaborn  
 - 🗂 Jupyter Notebook, Git, GitHub
 
 ---
@@ -353,7 +350,6 @@ The technical supplement includes:
 - **Data Visualization**  
 - **Scientific Method**  
 - **Data Science**  
-- **Machine Learning**  
 - **Statistical Analysis**
 
 
